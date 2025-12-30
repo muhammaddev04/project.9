@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css">
+</head>
+<body class="bg-gray-50">
+
+
+    <nav class="flex items-center justify-between max-w-330 m-auto p-6">
+        <img src="./Лого.png" alt="">
+        <div class="flex gap-7 hidden lg:flex">
+            <p>Как покупать</p>
+            <p>Распродажи</p>
+            <p>Цены</p>
+            <p>Помощь</p>
+            <p>Помощь</p>
+            <p>Блог</p>
+            <p>Магазины</p>
+        </div>
+        <div class="flex items-center gap-4">
+            <img src="./User.png" alt="">
+            <p>Вход</p>
+        </div>
+        <button class="bg-[#00D981] text-white px-6 py-3 rounded-4xl hidden lg:flex">Связаться с нами</button>
+    </nav>
+
+    <section class="bg-gradient-to-r from-[#5B52A3] to-[#40B8EA] max-w-350 m-auto rounded-3xl">
+        <div class="flex flex-col gap-5 p-6 max-w-330 m-auto lg:flex lg:flex-col lg:items-start lg:py-14">
+            <p class="text-white">Главная  /  Цены</p>
+            <h1 class="text-5xl text-white font-bold">Услуги доставки из Великобритании</h1>
+        </div>
+    
+       </section>
+
+
+
+       <section class="flex flex-col gap-5 mt-10 lg:flex lg:flex-row lg:justify-between lg:items-center max-w-330 m-auto">
+           <div class="flex flex-col items-center gap-4 p-6 lg:flex lg:flex-col lg:items-start">
+              <img src="./Ресурс 1 3.png" alt="">
+              <h1 class="text-xl font-bold text-center lg:text-start">Ваш личный адрес для покупок</h1>
+              <br>
+              <br>
+              <p class="text-[#1F2428] text-center lg:text-start">на нашем современном  автоматизированном складе в  безналоговом Делавэре</p>
+              <button class="bg-[#41B7E9] text-white px-7 py-3 rounded-xl">Бесплатно</button>
+            </div>
+            <div class="flex flex-col items-center gap-4 p-6 lg:flex lg:flex-col lg:items-start">
+                <img src="./Ресурс 1 5.png" alt="">
+                <h1 class="text-xl font-bold text-center lg:text-start">Объединение нескольких  посылок в одну</h1>
+                <p class="text-[#1F2428] text-center lg:text-start">ведь часто отправлять несколько  посылок в одной коробке гораздо выгоднее, чем по одной</p>
+                <button class="bg-[#41B7E9] text-white px-7 py-3 rounded-xl">от £10.00</button>
+              </div>
+              <div class="flex flex-col items-center gap-4 p-6 lg:flex lg:flex-col lg:items-start">
+                <img src="./Ресурс 1 2.png" alt="">
+                <h1 class="text-xl font-bold text-center lg:text-start">Усиленная упаковка  по запросу</h1>
+                <p class="text-[#1F2428] text-center lg:text-start">Мы дополнительно упакуем вашу посылку в пленку, коробку с  двойными стенками.</p>
+                <button class="bg-[#41B7E9] text-white px-7 py-3 rounded-xl">Бесплатно</button>
+              </div>
+              <div class="flex flex-col items-center gap-4 p-6 lg:flex-col lg:items-start">
+                <img src="./Ресурс 1 5.png" alt="">
+                <h1 class="text-xl font-bold text-center lg:text-start">Хранение входящих посылок 30 дней</h1>
+                <br>
+                <br>
+                <p class="text-[#1F2428] text-center lg:text-start">чем больше срок хранения  посылок на складе – тем больше  вы сможете собрать</p>
+                <button class="bg-[#41B7E9] text-white px-7 py-3 rounded-xl">Бесплатно</button>
+              </div>
+       </section>
+
+
+
+
+       <section class="flex flex-col items-center gap-6 p-6 mt-10 max-w-330 m-auto lg:flex lg:flex-col lg:items-start">
+            <h1 class="text-5xl font-bold">Онлайн-калькулятор <br>
+                стоимости доставки товара</h1>
+                <p>Задайте необходимые параметры посылки, и калькулятор рассчитает <br> приблизительную стоимость доставки вашей посылки из Англии.</p>
+                <div class="bg-white rounded-2xl shadow-lg p-8 md:p-12">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 mb-10">
+                      <div class="lg:col-span-1">
+                        <label for="country" class="block text-sm font-medium text-gray-700 mb-2">
+                          Страна:
+                        </label>
+                        <select id="country" class="w-full px-4 py-3 border-b-2  border-gray-400 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 ">
+                          <option>Россия</option>
+                          <option>Казахстан</option>
+                          <option>Беларусь</option>
+                        </select>
+                      </div>
+                      <div class="lg:col-span-1">
+                        <label for="city" class="block text-sm font-medium text-gray-700 mb-2">
+                          Город:
+                        </label>
+                        <input type="text" id="city" placeholder="Москва" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                      </div>
+              
+                      <div class="lg:col-span-1">
+                        <label for="postal" class="block text-sm font-medium text-gray-700 mb-2">
+                          Индекс:
+                        </label>
+                        <input type="text" id="postal" placeholder="Введите индекс" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                      </div>
+              
+                      <div class="lg:col-span-1">
+                        <label for="weight" class="block text-sm font-medium text-gray-700 mb-2">
+                          Вес посылки:
+                        </label>
+                        <input type="number" id="weight" step="0.1" value="0.5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                      </div>
+              
+                      <div class="lg:col-span-1">
+                        <label for="services" class="block text-sm font-medium text-gray-700 mb-2">
+                          Дополнительные услуги:
+                        </label>
+                        <select id="services" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                          <option>Выберите услуги</option>
+                          <option>Страховка</option>
+                          <option>Упаковка</option>
+                          <option>Экспресс-доставка</option>
+                        </select>
+                      </div>
+                    </div>
+                                  <button class="px-12 py-4 bg-[#00D981] text-white  rounded-full shadow-md hover:from-green-600 hover:to-green-700 transition duration-300">
+                      Рассчитать
+                    </button>
+                  </div>
+              
+                  
+       </section>
+
+
+
+       <div class="max-w-330 mx-auto p-6">
+
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-10">
+          Варианты доставки:
+        </h2>
+    
+        <div class="space-y-6">
+    
+          <div class="bg-white rounded-xl shadow-md p-6">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-8">
+              <div class="flex items-center gap-6">
+                <img src="./Иконка.png" alt="">
+                <h3 class="text-xl font-semibold text-gray-900">Почта России</h3>
+              </div>
+    
+              <div class="flex-1 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                  <p class="text-sm text-gray-600">Сроки:</p>
+                  <p class="font-medium text-gray-900">10–14 дней</p>
+                </div>
+                <div>
+                  <p class="text-sm text-gray-600">Стоимость доставки:</p>
+                  <p class="font-medium text-gray-900">от £27.00</p>
+                </div>
+                <div>
+                  <p class="text-sm text-gray-600">Итого:</p>
+                  <p class="text-2xl font-bold text-gray-900">£41.99</p>
+                </div>
+              </div>
+    
+              <div class="flex justify-center md:justify-end">
+                <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
+                  <span class="text-2xl">✓</span>
+                </div>
+              </div>
+            </div>
+          </div>
+    
+          <div class="bg-white rounded-xl shadow-md p-6">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-8">
+              <div class="flex items-center gap-6">
+                <img src="./Иконка copy.png" alt="">
+                <h3 class="text-xl font-semibold text-gray-900">EMS Почта Россия</h3>
+              </div>
+    
+              <div class="flex-1 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                  <p class="text-sm text-gray-600">Сроки:</p>
+                  <p class="font-medium text-gray-900">9–12 дней</p>
+                </div>
+                <div>
+                  <p class="text-sm text-gray-600">Стоимость доставки:</p>
+                  <p class="font-medium text-gray-900">от £40.00</p>
+                </div>
+                <div>
+                  <p class="text-sm text-gray-600">Итого:</p>
+                  <p class="text-2xl font-bold text-gray-900">£54.55</p>
+                </div>
+              </div>
+    
+              <div class="flex justify-center md:justify-end">
+                <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
+                  <span class="text-2xl">✓</span>
+                </div>
+              </div>
+            </div>
+          </div>
+    
+          <div class="bg-white rounded-xl shadow-md p-6">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-8">
+              <div class="flex items-center gap-6">
+               <img src="./Иконка copy 2.png" alt="">
+                <h3 class="text-xl font-semibold text-gray-900">Почта России мелкие пакеты</h3>
+              </div>
+    
+              <div class="flex-1 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                  <p class="text-sm text-gray-600">Сроки:</p>
+                  <p class="font-medium text-gray-900">10–14 дней</p>
+                </div>
+                <div>
+                  <p class="text-sm text-gray-600">Стоимость доставки:</p>
+                  <p class="font-medium text-gray-900">от £13.00</p>
+                </div>
+                <div>
+                  <p class="text-sm text-gray-600">Итого:</p>
+                  <p class="text-2xl font-bold text-gray-900">£90.50</p>
+                </div>
+              </div>
+    
+              <div class="flex justify-center md:justify-end">
+                <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
+                  <span class="text-2xl">✓</span>
+                </div>
+              </div>
+            </div>
+          </div>
+    
+        </div>
+
+
+
+        <div class="max-w-330 m-auto mt-20 p-6">
+
+            <h2 class="text-3xl font-bold text-gray-900 mb-8">Услуги склада</h2>
+        
+            <div class="space-y-4">
+                      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="bg-white rounded-lg p-5 flex justify-between">
+                  <span class="font-medium">Консолидация</span>
+                  <span class="text-gray-600">£1.00 / 1 трек</span>
+                </div>
+                <div class="bg-white rounded-lg p-5 flex justify-between">
+                  <span class="font-medium">Заполнение декларации</span>
+                  <span class="text-gray-600">£1.00</span>
+                </div>
+                <div class="bg-white rounded-lg p-5 flex justify-between">
+                  <span class="font-medium">Дополнительная упаковка</span>
+                  <span class="text-gray-600">£5.00</span>
+                </div>
+                <div class="bg-white rounded-lg p-5 flex justify-between">
+                  <span class="font-medium">Упаковка хрупких предметов</span>
+                  <span class="text-gray-600">£10.00</span>
+                </div>
+              </div>
+        
+              <div class="space-y-4">
+                <div class="bg-white rounded-lg p-5 flex justify-between items-start">
+                  <div>
+                    <p class="font-medium">Заполнение декларации</p>
+                  </div>
+                  <span class="text-gray-600">£1.00</span>
+                </div>
+        
+                <div class="bg-white rounded-lg p-5 flex justify-between items-start">
+                  <div>
+                    <p class="font-medium">Разделение заказа</p>
+                  </div>
+                  <span class="text-gray-600">£2.00</span>
+                </div>
+        
+                <div class="bg-white rounded-lg p-5 flex justify-between items-start">
+                  <div>
+                    <p class="font-medium">Сборка исходящей посылки вне очереди или экспресс сборка</p>
+                    <p class="text-sm text-gray-500 mt-1">Чтобы сэкономить время</p>
+                  </div>
+                  <span class="text-gray-600">£5.00</span>
+                </div>
+        
+                <div class="bg-white rounded-lg p-5 flex justify-between items-start">
+                  <div>
+                    <p class="font-medium">Фото содержимого входящей посылки</p>
+                    <p class="text-sm text-gray-500 mt-1">3 фото за $5 или 10 фото за $8, а ещё можно попросить сфотографировать бирку или подарочный сертификат</p>
+                  </div>
+                  <span class="text-gray-600">£1.00 за 1 фото</span>
+                </div>
+        
+                <div class="bg-white rounded-lg p-5 flex justify-between items-start">
+                  <div>
+                    <p class="font-medium">Возврат вещей в магазин</p>
+                    <p class="text-sm text-gray-500 mt-1">В случае, если вещи нельзя отправить в страну назначения, возврат в магазин для услуги "Виртуальный адрес"</p>
+                  </div>
+                  <span class="text-gray-600">£10 + почтовые расходы</span>
+                </div>
+        
+                <div class="bg-white rounded-lg p-5 flex justify-between items-start">
+                  <div>
+                    <p class="font-medium">Проверка техники на работоспособность</p>
+                    <p class="text-sm text-gray-500 mt-1">Проверка электроники на включение/выключение (запрос через тикеты).</p>
+                  </div>
+                  <span class="text-gray-600">£10</span>
+                </div>
+        
+                <div class="bg-white rounded-lg p-5 flex justify-between items-start">
+                  <div>
+                    <p class="font-medium">Удаление инвойса</p>
+                    <p class="text-sm text-gray-500 mt-1">Удаляем чек/инвойс из посылки перед отправкой</p>
+                  </div>
+                  <span class="text-gray-600">Бесплатно</span>
+                </div>
+        
+                <div class="bg-white rounded-lg p-5 flex justify-between items-start">
+                  <div>
+                    <p class="font-medium">Дополнительная упаковка</p>
+                    <p class="text-sm text-gray-500 mt-1">Любые нестандартные пожелания по упаковке</p>
+                  </div>
+                  <span class="text-gray-600">По договорённости</span>
+                </div>
+        
+              </div>
+            </div>
+        
+          </div>
+
+
+
+
+          <section>
+            <div class="max-w-330 m-auto mt-20 p-6">
+                <h1 class="text-4xl font-bold text-gray-900 mb-12">
+                  Покупки с операторами Okeypost.com
+                </h1>
+                <div class="space-y-8">
+                  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="md:col-span-2 bg-white rounded-2xl p-8 shadow-sm">
+                      <h3 class="text-xl font-semibold text-gray-900 mb-3">
+                        Быстрое оформление покупок в интернет-магазинах
+                      </h3>
+                      <p class="text-gray-600 leading-relaxed">
+                        Вы присылаете ссылки, а оформлением заказов занимаются операторы Почтой.com. Они сделают покупки за вас, проконтролируют доставку на склад и сообщат, когда всё будет готово.
+                      </p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-8 shadow-sm flex flex-col justify-center">
+                      <p class="text-lg font-medium text-gray-900 mb-2">
+                        5% от стоимости товаров
+                      </p>
+                      <p class="text-gray-600">
+                        минимум £7 для каждого магазина<br>
+                        Но не менее £7 для каждого лота eBay
+                      </p>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                                        <div class="md:col-span-2 bg-white rounded-2xl p-8 shadow-sm">
+                      <h3 class="text-xl font-semibold text-gray-900 mb-3">
+                        Фото товара по услуге "Покупка с операторами"
+                      </h3>
+                      <p class="text-gray-600 leading-relaxed">
+                        Три фото выбранного вами товара, приобретенного по услуге "Полное сопровождение"
+                      </p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-8 shadow-sm flex items-center justify-center">
+                      <p class="text-2xl font-semibold text-gray-900">£2</p>
+                    </div>
+                  </div>
+            
+                </div>
+            
+              </div>
+          </section>
+    
+
+
+          <section class="bg-gradient-to-r from-[#5B52A3] to-[#40B8EA] max-w-350 m-auto rounded-3xl mt-20">
+            <div class="flex flex-col items-center gap-7 p-6 lg:flex lg:flex-row ">
+                <img src="./Ресурс 1 6.png" alt="">
+                <div class="flex flex-col gap-6 lg:gap-10">
+                    <h1 class="text-4xl text-white lg:font-bold">Попробуйте заказывать с оператором прямо сейчас. Пришлите ссылку на товар, его купят и доставят на наш склад в кратчайшие сроки.</h1>
+                    <input class="border-b-2 border-white text-white" type="text" name="" id="" placeholder="Введите ссылку на товар">
+                    <div class="flex gap-10">
+                        <button class="bg-[#00D981] text-white px-6 py-3 rounded-4xl">Отправить</button>
+                        <p class="text-white hidden lg:flex">Нажимая на кнопку вы подтверждаете согласие с правилами <br> предоставления услуги и политикой конфиденциальности</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="flex flex-col gap-10 p-6 lg:flex lg:flex-row lg:items-start lg:justify-between max-w-330 m-auto mt-20">
+            <div class="flex justify-between lg:flex lg:flex-col lg:items-start lg:gap-8">
+                <img src="./Лого.png" alt="">
+                <img src="./Соцсети.png" alt="">
+            </div>
+            <div class="flex flex-col gap-3">
+                <h1 class="font-bold text-xl">О компании</h1>
+                <p>Услуги</p>
+                <p>Цены</p>
+                <p>Отзывы</p>
+                <p>Контакты</p>
+                <p>Вакансии</p>
+                <p>Соглашение о персональных данных</p>
+                <p>Условия использования</p>
+            </div>
+            <div class="flex flex-col gap-3">
+                <h1 class="font-bold text-xl">Полезное</h1>
+                <p>Как работает наш сервис
+                </p>
+                <p>Как покупать с оператором
+                </p>
+                <p>Ответы на частые вопросы
+                </p>
+                <p>Популярные магазины
+                </p>
+                <p>Черный список магазинов
+                </p>
+                <p>Актуальные распродажи</p>
+            </div>
+            <div class="flex flex-col gap-3">
+                <h1 class="font-bold text-xl">Спецпроекты</h1>
+                <p>50% на первую доставку
+                </p>
+                <p>Скидки для постоянных клиентов
+                </p>
+                <p>Реферальная программа
+                </p>
+                <p>Кэшбек Mr. Rebates и Rakuten
+                </p>
+                <p>Stop Fraud</p>
+            </div>
+       </section>
+
+</body>
+</html>
